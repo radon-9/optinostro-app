@@ -53,3 +53,10 @@ Adjust parameters in the Macro Stress Simulation Engine (e.g., set SWIFT delay t
 
 Validation and Backend Setup (Coming Soon)
 (Instructions for running the Python/FastAPI backend, executing PuLP optimizations, and training the RandomForest models locally will be added as the backend components are fully decoupled and open-sourced).
+
+![Dashboard Preview](./screenshots/screenshot-1.png)
+
+
+Click "Execute Stress Scenario":
+
+![Dashboard Preview](./screenshots/screenshot-2.png)
