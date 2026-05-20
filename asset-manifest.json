@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/optinostro-app/static/css/main.cf890fdb.css",
+    "main.js": "/optinostro-app/static/js/main.69afab67.js",
+    "static/media/optinostro-logo.png": "/optinostro-app/static/media/optinostro-logo.7b563b9ee028fced7e9e.png",
+    "index.html": "/optinostro-app/index.html",
+    "main.cf890fdb.css.map": "/optinostro-app/static/css/main.cf890fdb.css.map",
+    "main.69afab67.js.map": "/optinostro-app/static/js/main.69afab67.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf890fdb.css",
+    "static/js/main.69afab67.js"
+  ]
+}
